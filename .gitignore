@@ -1,0 +1,45 @@
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Build output and packaged apps
+build/
+Build/
+dist/
+DerivedData/
+*.app/
+*.dSYM/
+*.dSYM.zip
+*.dmg
+*.pkg
+*.zip
+*.tar.gz
+*.xcarchive/
+*.ipa
+*.iconset/
+
+# Xcode user settings
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+
+# Local settings and signing material
+.env
+.env.*
+*.local.xcconfig
+*.p12
+*.pfx
+*.cer
+*.certSigningRequest
+*.mobileprovision
+*.provisionprofile
+*.keychain
+*.keychain-db
+
+# macOS
+.DS_Store
