@@ -1,6 +1,8 @@
 # StudioPair
 
-<!-- demo animation: docs/demo.webp, coming soon -->
+<p align="center"><img src="docs/demo.webp" alt="StudioPair demo" width="720"></p>
+
+<p align="center"><a href="docs/studiopair-teaser.mp4">Watch the full demo (with sound)</a></p>
 
 **StudioPair is a macOS menu bar app that turns two Apple Studio Displays into one stereo output and keeps their brightness and microphone settings in sync.**
 
